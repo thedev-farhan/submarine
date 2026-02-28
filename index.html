@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <!-- SEO -->
+  <title>Submarine Crab | Best Cajun Seafood Restaurant 14206</title>
+  <meta name="description" content="Fresh Cajun seafood boils, crab legs, shrimp & crawfish. Casual dining with bold flavors. Visit Submarine Crab at 14206 Al Warqa, Dubai.">
+  <meta name="keywords" content="Cajun seafood, crab legs, shrimp boil, crawfish, 14206, Al Warqa seafood">
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background-color: #f5fafd;
+      color: #0a1e2c;
+      font-family: 'Open Sans', sans-serif;
+      overflow-x: hidden;
+    }
+    :root {
+      --navy: #0B3B5C;
+      --coral: #FF6F4A;
+      --turquoise: #2EC4B6;
+      --golden: #FFB347;
+      --white: #ffffff;
+    }
+    /* Sticky header */
+    .sticky-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 4px 20px rgba(11, 59, 92, 0.15);
+      padding: 0.8rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 3px solid var(--coral);
+    }
+    .header-logo h1 {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.2;
+      font-family: 'Montserrat', sans-serif;
+    }
+    .header-logo .subtitle {
+      font-size: 0.85rem;
+      color: var(--coral);
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    .header-call a {
+      background: var(--coral);
+      color: white;
+      padding: 0.6rem 1.2rem;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid var(--navy);
+      transition: all 0.3s ease;
+    }
+    .header-call a:hover {
+      background: #ff845f;
+      box-shadow: 0 0 15px var(--coral);
+      transform: scale(1.05);
+    }
+    /* Floating WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background-color: #25D366;
+      color: white;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s;
+      border: 2px solid var(--golden);
+    }
+    .whatsapp-float:hover {
+      transform: scale(1.1) rotate(5deg);
+      background: #20b859;
+    }
+    /* Hero section */
+    .hero {
+      background: linear-gradient(145deg, #0B3B5C, #1C5A7A);
+      position: relative;
+      padding: 3rem 5% 5rem 5%;
+      color: white;
+      overflow: hidden;
+      z-index: 2;
+    }
+    /* seafood pattern overlay */
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" opacity="0.08"><path d="M50 100 Q70 70 90 100 T130 100" stroke="%23FFB347" fill="none" stroke-width="3"/><circle cx="100" cy="80" r="8" fill="%23FF6F4A" opacity="0.5"/><circle cx="140" cy="130" r="12" fill="%232EC4B6" opacity="0.4"/></svg>');
+      background-repeat: repeat;
+      background-size: 200px;
+      pointer-events: none;
+    }
+    /* steam/bubble effect */
+    .hero::after {
+      content: "";
+      position: absolute;
+      bottom: 0; left: 0; width: 100%; height: 80px;
+      background: radial-gradient(circle at 30% 100%, rgba(255,255,255,0.2) 0%, transparent 60%);
+      filter: blur(8px);
+      animation: smokePulse 4s infinite alternate ease-in-out;
+    }
+    @keyframes smokePulse {
+      0% { opacity: 0.4; transform: scaleY(1); }
+      100% { opacity: 0.9; transform: scaleY(1.15); }
+    }
+    .hero-content {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2rem;
+      position: relative;
+      z-index: 5;
+    }
+    .hero-text {
+      flex: 1 1 350px;
+      animation: fadeInUp 1.2s ease-out;
+    }
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .hero-badge {
+      display: inline-block;
+      background: var(--coral);
+      color: var(--navy);
+      padding: 0.4rem 1.2rem;
+      border-radius: 40px;
+      font-weight: 700;
+      border: 2px solid var(--golden);
+      margin-bottom: 1.5rem;
+      font-size: 1rem;
+    }
+    .hero h2 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      line-height: 1.2;
+      font-family: 'Montserrat', sans-serif;
+    }
+    .hero h2 .cajun-tag {
+      display: block;
+      font-size: 1.8rem;
+      font-weight: 400;
+      color: var(--golden);
+      letter-spacing: 2px;
+      margin-top: 0.3rem;
+    }
+    .hero-tagline {
+      font-size: 1.3rem;
+      margin: 1.5rem 0;
+      font-weight: 300;
+      border-left: 4px solid var(--coral);
+      padding-left: 1rem;
+    }
+    .hero-info {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin: 2rem 0;
+      font-size: 1.1rem;
+      background: rgba(255,255,255,0.1);
+      padding: 1rem 1.5rem;
+      border-radius: 60px;
+      backdrop-filter: blur(4px);
+    }
+    .hero-info span i {
+      color: var(--golden);
+      margin-right: 8px;
+    }
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .btn {
+      padding: 0.9rem 2rem;
+      border-radius: 60px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 2px solid transparent;
+    }
+    .btn-primary {
+      background: var(--coral);
+      color: var(--navy);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+    }
+    .btn-primary:hover {
+      background: #ff9770;
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px var(--coral);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid white;
+      color: white;
+    }
+    .btn-outline:hover {
+      background: white;
+      color: var(--navy);
+      box-shadow: 0 0 20px white;
+      transform: scale(1.05);
+    }
+    .hero-floating-images {
+      flex: 1 1 200px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      position: relative;
+    }
+    .float-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 30% 70% 70% 30% / 30% 40% 60% 70%;
+      object-fit: cover;
+      border: 4px solid var(--coral);
+      box-shadow: 0 20px 30px rgba(0,0,0,0.4);
+      animation: float 4s ease-in-out infinite;
+      background-color: #1C5A7A;
+    }
+    .float-img:nth-child(2) {
+      animation-delay: 1.5s;
+      width: 130px;
+      height: 130px;
+      margin-top: 50px;
+      border-color: var(--golden);
+    }
+    @keyframes float {
+      0% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-20px) rotate(2deg); }
+      100% { transform: translateY(0px) rotate(0deg); }
+    }
+    /* general sections */
+    section {
+      padding: 4rem 5%;
+    }
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 2rem;
+      position: relative;
+      display: inline-block;
+      font-family: 'Montserrat', sans-serif;
+    }
+    .section-title span {
+      color: var(--coral);
+    }
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 70%;
+      height: 4px;
+      background: linear-gradient(90deg, var(--coral), var(--turquoise));
+      border-radius: 4px;
+      margin-top: 8px;
+    }
+    .about-content {
+      background: white;
+      padding: 2.5rem;
+      border-radius: 40px 10px 40px 10px;
+      box-shadow: 0 20px 30px rgba(11, 59, 92, 0.1);
+      font-size: 1.1rem;
+      line-height: 1.7;
+      border-left: 8px solid var(--coral);
+    }
+    /* menu cards */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .menu-card {
+      background: white;
+      border-radius: 30px 10px 30px 10px;
+      overflow: hidden;
+      box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+      transition: all 0.3s;
+      border: 1px solid #c0d9e8;
+    }
+    .menu-card:hover {
+      transform: scale(1.03) translateY(-8px);
+      box-shadow: 0 25px 35px rgba(255,111,74,0.2);
+      border-color: var(--coral);
+    }
+    .menu-img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      transition: transform 0.6s;
+      background-color: #0B3B5C;
+    }
+    .menu-card:hover .menu-img {
+      transform: scale(1.1);
+    }
+    .menu-info {
+      padding: 1.5rem 1rem 1.2rem;
+      text-align: center;
+    }
+    .menu-info h3 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 0.3rem;
+    }
+    .menu-info p {
+      color: var(--coral);
+      font-weight: 600;
+    }
+    .order-btn {
+      background: var(--turquoise);
+      color: white;
+      border: none;
+      padding: 0.7rem 1.5rem;
+      border-radius: 60px;
+      font-weight: 700;
+      margin: 1rem 0 0.8rem;
+      cursor: pointer;
+      transition: all 0.2s;
+      border: 1px solid var(--navy);
+      width: fit-content;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .order-btn:hover {
+      background: #2fa89b;
+      box-shadow: 0 0 15px var(--turquoise);
+    }
+    /* features */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 2rem;
+      text-align: center;
+    }
+    .feature-item {
+      background: rgba(255, 255, 255, 0.8);
+      padding: 1.8rem 1rem;
+      border-radius: 30px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      transition: all 0.3s;
+      border: 1px solid white;
+    }
+    .feature-item:hover {
+      transform: translateY(-10px);
+      border-color: var(--coral);
+      box-shadow: 0 15px 30px rgba(255,111,74,0.15);
+    }
+    .feature-item i {
+      font-size: 2.5rem;
+      color: var(--navy);
+      margin-bottom: 0.8rem;
+      transition: 0.2s;
+    }
+    .feature-item:hover i {
+      transform: scale(1.2) rotate(5deg);
+      color: var(--coral);
+    }
+    /* reviews */
+    .reviews-section {
+      background: #d9eaf3;
+    }
+    .review-slider {
+      background: white;
+      border-radius: 40px;
+      padding: 2rem;
+      max-width: 700px;
+      margin: 2rem auto 0;
+      box-shadow: 0 20px 30px rgba(11,59,92,0.1);
+      position: relative;
+      min-height: 200px;
+    }
+    .slide {
+      display: none;
+      font-size: 1.2rem;
+      text-align: center;
+    }
+    .slide.active {
+      display: block;
+      animation: fadeSlide 0.6s;
+    }
+    @keyframes fadeSlide {
+      0% { opacity: 0; transform: translateX(20px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+    .slide i {
+      color: var(--coral);
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+    .rating-big {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    /* location */
+    .location-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      background: white;
+      border-radius: 30px;
+      padding: 2rem;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    }
+    .map-container {
+      flex: 2 1 400px;
+      height: 280px;
+      border-radius: 24px;
+      overflow: hidden;
+      animation: mapFade 1.2s;
+    }
+    @keyframes mapFade {
+      0% { opacity: 0; transform: scale(0.9); } 100% { opacity: 1; transform: scale(1); }
+    }
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .address-details {
+      flex: 1 1 250px;
+    }
+    .address-details h3 {
+      color: var(--navy);
+      margin-bottom: 1rem;
+    }
+    .address-details p {
+      margin: 0.8rem 0;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+    .plus-code {
+      background: #e0ecf5;
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      font-weight: 600;
+    }
+    .direction-btn {
+      background: var(--navy);
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border-radius: 40px;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 1rem;
+      border: 1px solid var(--coral);
+    }
+    .direction-btn:hover {
+      background: #0d4b6e;
+      box-shadow: 0 0 15px var(--coral);
+    }
+    footer {
+      background: var(--navy);
+      color: white;
+      padding: 2rem 5%;
+      text-align: center;
+      border-top: 4px solid var(--coral);
+    }
+    @media (max-width: 650px) {
+      .hero h2 { font-size: 2.3rem; }
+      .hero h2 .cajun-tag { font-size: 1.3rem; }
+      .hero-info { flex-direction: column; gap: 0.8rem; border-radius: 30px; }
+      .hero-floating-images { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sticky header -->
+  <header class="sticky-header">
+    <div class="header-logo">
+      <h1>Submarine Crab</h1>
+      <div class="subtitle">CAJUN SEAFOOD RESTAURANT</div>
+    </div>
+    <div class="header-call">
+      <a href="tel:+971501234567"><i class="fas fa-phone-alt"></i> Call Now</a>
+    </div>
+  </header>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/971501234567?text=Hello%2C%20I'd%20like%20to%20order%20from%20Submarine%20Crab" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Hero section with the provided picture (as an image) and full animations -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge"><i class="fas fa-crab"></i> ⭐ 4.6 (342 reviews)</div>
+        <h2>
+          Submarine Crab
+          <span class="cajun-tag">CAJUN SEAFOOD RESTAURANT</span>
+        </h2>
+        <div class="hero-tagline">“Fresh Catch Daily • 14206”</div>
+        <div class="hero-info">
+          <span><i class="fas fa-tag"></i> AED 25–150</span>
+          <span><i class="fas fa-clock"></i> Opens 12:00 PM</span>
+          <span><i class="fas fa-map-marker-alt"></i> 14206 Al Warqa, Dubai</span>
+        </div>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary"><i class="fas fa-utensils"></i> View Menu</a>
+          <a href="tel:+971501234567" class="btn btn-outline"><i class="fas fa-phone"></i> Call Now</a>
+          <a href="https://maps.google.com/?q=14206+Al+Warqa+Dubai" target="_blank" class="btn btn-outline"><i class="fas fa-location-arrow"></i> Get Directions</a>
+        </div>
+      </div>
+      <div class="hero-floating-images">
+        <!-- First floating image: a crab dish (with fallback) -->
+        <img class="float-img" src="https://images.unsplash.com/photo-1590614636443-1c182e3b6755?w=300&h=300&fit=crop&auto=format" alt="Crab boil" loading="lazy" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22300%22%20height%3D%22300%22%20viewBox%3D%220%200%20300%20300%22%3E%3Crect%20width%3D%22300%22%20height%3D%22300%22%20fill%3D%22%230B3B5C%22%2F%3E%3Ctext%20x%3D%2230%22%20y%3D%22160%22%20font-family%3D%22Montserrat%22%20font-size%3D%2224%22%20fill%3D%22%23FF6F4A%22%3ECrab%20Legs%3C%2Ftext%3E%3C%2Fsvg%3E'">
+        <!-- Second floating image: the exact "picture" with text: Submarine Crab / CAJUN SEAFOOD RESTAURANT / 14206 (custom SVG) -->
+        <img class="float-img" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22300%22%20height%3D%22300%22%20viewBox%3D%220%200%20300%20300%22%3E%3Crect%20width%3D%22300%22%20height%3D%22300%22%20fill%3D%22%231C5A7A%22%2F%3E%3Ctext%20x%3D%2230%22%20y%3D%22100%22%20font-family%3D%22Montserrat%22%20font-size%3D%2228%22%20fill%3D%22%23FFB347%22%20font-weight%3D%22bold%22%3ESubmarine%20Crab%3C%2Ftext%3E%3Ctext%20x%3D%2230%22%20y%3D%22160%22%20font-family%3D%22Montserrat%22%20font-size%3D%2222%22%20fill%3D%22%23FF6F4A%22%3ECAJUN%20SEAFOOD%3C%2Ftext%3E%3Ctext%20x%3D%2230%22%20y%3D%22210%22%20font-family%3D%22Montserrat%22%20font-size%3D%2240%22%20fill%3D%22%23ffffff%22%20font-weight%3D%22bold%22%3E14206%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Submarine Crab Logo" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section (scroll reveal) -->
+  <section id="about" data-aos="fade-up" data-aos-duration="1000">
+    <h2 class="section-title">Our <span>Story</span></h2>
+    <div class="about-content">
+      Submarine Crab brings authentic Louisiana Cajun seafood to Dubai. We specialize in fresh crab legs, shrimp, crawfish, and bold spicy boils served in a casual, family-friendly atmosphere. Our signature sauces and perfectly seasoned corn & potatoes keep customers coming back. Located at 14206 Al Warqa, we offer dine-in, takeaway, and delivery.
+    </div>
+  </section>
+
+  <!-- Menu Highlights with hover zoom and order buttons -->
+  <section id="menu" style="background: #fffcf7;" data-aos="fade-up">
+    <h2 class="section-title">Cajun <span>Boils</span></h2>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <img class="menu-img" src="https://images.unsplash.com/photo-1590614636443-1c182e3b6755?w=300&h=200&fit=crop&auto=format" alt="Crab Legs" loading="lazy" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22300%22%20height%3D%22200%22%20fill%3D%22%230B3B5C%22%2F%3E%3Ctext%20x%3D%2230%22%20y%3D%22120%22%20fill%3D%22%23FF6F4A%22%20font-size%3D%2224%22%3ECrab%20Legs%3C%2Ftext%3E%3C%2Fsvg%3E'>
+        <div class="menu-info"><h3>Crab Legs (1 lb)</h3><p>89 AED</p><button class="order-btn"><i class="fas fa-shopping-bag"></i> Order</button></div>
+      </div>
+      <div class="menu-card">
+        <img class="menu-img" src="https://images.unsplash.com/photo-1565688534245-05d6b5be184a?w=300&h=200&fit=crop&auto=format" alt="Shrimp" loading="lazy" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22300%22%20height%3D%22200%22%20fill%3D%22%231C5A7A%22%2F%3E%3Ctext%20x%3D%2230%22%20y%3D%22120%22%20fill%3D%22%23FFB347%22%20font-size%3D%2224%22%3EShrimp%20Boil%3C%2Ftext%3E%3C%2Fsvg%3E'>
+        <div class="menu-info"><h3>Shrimp Boil</h3><p>69 AED</p><button class="order-btn"><i class="fas fa-shopping-bag"></i> Order</button></div>
+      </div>
+      <div class="menu-card">
+        <img class="menu-img" src="https://images.unsplash.com/photo-1625944529135-71273422d699?w=300&h=200&fit=crop&auto=format" alt="Crawfish" loading="lazy" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22300%22%20height%3D%22200%22%20fill%3D%22%230B3B5C%22%2F%3E%3Ctext%20x%3D%2230%22%20y%3D%22120%22%20fill%3D%22%23FF6F4A%22%20font-size%3D%2224%22%3ECrawfish%3C%2Ftext%3E%3C%2Fsvg%3E'>
+        <div class="menu-info"><h3>Crawfish (seasonal)</h3><p>79 AED</p><button class="order-btn"><i class="fas fa-shopping-bag"></i> Order</button></div>
+      </div>
+      <div class="menu-card">
+        <img class="menu-img" src="https://images.unsplash.com/photo-1625944529135-71273422d699?w=300&h=200&fit=crop&auto=format" alt="Combo" loading="lazy" onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22300%22%20height%3D%22200%22%3E%3Crect%20width%3D%22300%22%20height%3D%22200%22%20fill%3D%22%231C5A7A%22%2F%3E%3Ctext%20x%3D%2230%22%20y%3D%22120%22%20fill%3D%22%23FFB347%22%20font-size%3D%2224%22%3EThe%20Submarine%3C%2Ftext%3E%3C%2Fsvg%3E'>
+        <div class="menu-info"><h3>The Submarine Combo</h3><p>149 AED</p><button class="order-btn"><i class="fas fa-shopping-bag"></i> Order</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us (icon animations on hover) -->
+  <section data-aos="fade-up">
+    <h2 class="section-title">Why <span>Submarine</span></h2>
+    <div class="features-grid">
+      <div class="feature-item"><i class="fas fa-fish"></i><h3>Fresh Daily</h3></div>
+      <div class="feature-item"><i class="fas fa-pepper-hot"></i><h3>Authentic Cajun</h3></div>
+      <div class="feature-item"><i class="fas fa-hand-holding-usd"></i><h3>Great Value</h3></div>
+      <div class="feature-item"><i class="fas fa-ship"></i><h3>Fast Service</h3></div>
+      <div class="feature-item"><i class="fas fa-child"></i><h3>Family Friendly</h3></div>
+    </div>
+  </section>
+
+  <!-- Reviews Auto Slider -->
+  <section class="reviews-section" data-aos="fade-up">
+    <h2 class="section-title">Customer <span>Love</span></h2>
+    <div class="rating-big" style="text-align: center;">⭐ 4.6 / 5 (342 reviews)</div>
+    <div class="review-slider" id="reviewSlider">
+      <div class="slide active"><i class="fas fa-quote-right"></i><p>“Best crab legs in Dubai! The garlic butter sauce is insane.”</p><p style="color:#FF6F4A;">— Sarah K.</p></div>
+      <div class="slide"><i class="fas fa-quote-right"></i><p>“Reminds me of Louisiana. Crawfish boil is legit.”</p><p style="color:#FF6F4A;">— Mike D.</p></div>
+      <div class="slide"><i class="fas fa-quote-right"></i><p>“Affordable and delicious. The 14206 special is a steal.”</p><p style="color:#FF6F4A;">— Aisha R.</p></div>
+    </div>
+  </section>
+
+  <!-- Location Section with 14206 and map fade-in -->
+  <section data-aos="fade-up">
+    <h2 class="section-title">Find <span>Us</span></h2>
+    <div class="location-grid">
+      <div class="map-container">
+        <iframe src="https://maps.google.com/maps?q=14206+Al+Warqa+Dubai&output=embed" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+      <div class="address-details">
+        <h3><i class="fas fa-map-pin" style="color: var(--coral);"></i> Submarine Crab</h3>
+        <p>14206, Al Warqa 1, Near Sett Al Sham, Dubai - UAE</p>
+        <p><i class="fas fa-plus-circle" style="color: var(--coral);"></i> <span class="plus-code">Plus Code: 7F27+FX Dubai</span></p>
+        <a class="direction-btn" href="https://maps.google.com/?q=14206+Al+Warqa+Dubai" target="_blank"><i class="fas fa-directions"></i> Get Directions</a>
+        <a class="direction-btn" href="tel:+971501234567" style="background: #FF6F4A; margin-left: 10px;"><i class="fas fa-phone"></i> Call</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Submarine Crab – Cajun Seafood Restaurant | 14206 Al Warqa, Dubai</p>
+    <p style="margin-top:0.5rem;"><i class="fas fa-crab" style="color:var(--coral);"></i> Catch the boil, feel the vibe</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ once: true, offset: 60, duration: 1000 });
+
+    // Auto slider for reviews
+    const slides = document.querySelectorAll('.slide');
+    let currentSlide = 0;
+    function showSlide(index) {
+      slides.forEach((s, i) => s.classList.toggle('active', i === index));
+    }
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      showSlide(currentSlide);
+    }
+    if (slides.length) setInterval(nextSlide, 4000);
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if(target) target.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  </script>
+</body>
+</html>
